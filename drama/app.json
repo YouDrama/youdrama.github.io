@@ -1,6 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "youdrama",
+  "defaultDramaId": "1000352-self",
   "name": "You Drama",
   "logo": "./assets/youdrama.png",
   "theme": {
