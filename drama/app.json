@@ -1,7 +1,13 @@
 {
   "schemaVersion": 1,
   "id": "youdrama",
-  "defaultDramaId": "1000352-self",
+  "dramaFallback": {
+    "defaultLanguage": "en",
+    "byLanguage": {
+      "en": "1000352-self",
+      "es": "1001629-self"
+    }
+  },
   "name": "You Drama",
   "logo": "./assets/youdrama.png",
   "theme": {
